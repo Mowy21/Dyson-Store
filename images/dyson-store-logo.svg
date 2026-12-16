@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#4a078c"/><stop offset="1" stop-color="#35006f"/></linearGradient>
+ <linearGradient id="red" x2=".9" y2="1"><stop stop-color="#ff283d"/><stop offset="1" stop-color="#c90028"/></linearGradient>
+ <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dedce5"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="640" height="640" fill="url(#bg)"/>
+<!-- round mascot badge -->
+<circle cx="320" cy="218" r="163" fill="none" stroke="#fff" stroke-width="17"/>
+<!-- ears / brow / face silhouette -->
+<path d="M179 209 Q194 124 257 147 Q282 112 320 133 Q358 112 383 147 Q446 124 461 209 Q468 272 420 310 Q383 346 320 344 Q257 346 220 310 Q172 272 179 209Z" fill="#fff"/>
+<!-- expressive brows -->
+<path d="M213 192 Q247 130 298 170 Q269 156 244 207Z M342 170 Q393 130 427 192 L396 207 Q371 156 342 170Z" fill="#390078"/>
+<!-- eyes -->
+<path d="M215 221 Q241 173 284 199 Q313 218 294 257 Q270 292 237 269 Q212 252 215 221Z" fill="#390078"/>
+<path d="M425 221 Q399 173 356 199 Q327 218 346 257 Q370 292 403 269 Q428 252 425 221Z" fill="#390078"/>
+<ellipse cx="250" cy="211" rx="11" ry="14" fill="#fff"/><ellipse cx="390" cy="211" rx="11" ry="14" fill="#fff"/>
+<!-- grin -->
+<path d="M224 276 Q320 337 416 276 Q385 323 320 324 Q255 323 224 276Z" fill="#390078"/>
+<path d="M248 286 Q320 315 392 286" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<!-- hands / arms -->
+<path d="M205 300 Q163 312 165 357 Q168 386 197 389 Q221 388 234 360 L251 335Z" fill="#fff"/>
+<path d="M435 300 Q477 312 475 357 Q472 386 443 389 Q419 388 406 360 L389 335Z" fill="#fff"/>
+<path d="M178 352 Q185 333 196 341 Q207 324 218 339 Q231 355 211 373 Q194 389 178 372Z" fill="#fff"/>
+<path d="M462 352 Q455 333 444 341 Q433 324 422 339 Q409 355 429 373 Q446 389 462 372Z" fill="#fff"/>
+<!-- curled tail -->
+<path d="M320 349 C270 350 251 397 276 430 C300 461 352 449 354 414 C355 390 332 377 313 389 C300 397 302 414 315 418 C323 421 330 416 330 410" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+<!-- santa hat shadow -->
+<path d="M252 143 Q267 42 360 31 Q429 22 460 105 L488 166 Q424 190 357 173Z" fill="#1b003b" opacity=".3" filter="url(#shadow)"/>
+<!-- hat -->
+<path d="M251 145 Q265 59 346 34 Q410 12 451 81 Q472 118 489 163 Q422 187 356 170Z" fill="url(#red)" stroke="#c90028" stroke-width="4"/>
+<path d="M270 132 Q292 80 350 57 Q406 36 435 84 Q397 77 365 101 Q327 126 307 159Z" fill="#ed102f" opacity=".65"/>
+<!-- hat fur brim -->
+<path d="M250 137 Q302 102 366 113 Q423 123 468 161 Q486 177 474 196 Q465 216 444 205 Q391 178 347 176 Q296 173 268 191 Q247 199 238 179 Q231 158 250 137Z" fill="url(#fur)" stroke="#e8e5ec" stroke-width="5"/>
+<path d="M250 157 Q310 124 372 137 Q419 146 458 178" fill="none" stroke="#fff" stroke-width="7" opacity=".85" stroke-linecap="round"/>
+<!-- pom pom -->
+<circle cx="482" cy="203" r="30" fill="url(#fur)"/><circle cx="471" cy="192" r="8" fill="#fff" opacity=".85"/>
+<!-- wordmark -->
+<text x="320" y="503" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="117" font-weight="900" letter-spacing="-7">DYSON</text>
+<text x="320" y="578" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="900" letter-spacing="7">STORE</text>
+</svg>
